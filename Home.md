@@ -1,4 +1,4 @@
-Welcome to the git_practice wi### ki!
+Welcome to the git_practice wiki!
 
 ### Current release schedule of [Program List](https://github.com/cdl01/git_practice/projects)
 
