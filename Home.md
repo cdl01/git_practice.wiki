@@ -1,6 +1,4 @@
-### Current release schedule of [Program List](https://github.com/cdl01/git_practice/projects)
-
-**The next set of dates are:**
+### Current release schedule of [Program List](https://github.com/cdl01/git_practice/projects) dates are:
 
 * Integration Testing:
 * Stress Testing:
